@@ -36,7 +36,7 @@ export default function AdminLogin() {
     <div className="min-h-screen bg-navy flex items-center justify-center px-6">
       <div className="bg-white rounded-2xl shadow-xl p-10 w-full max-w-sm">
         <h1 className="font-display text-xl font-700 text-navy mb-1">Admin Login</h1>
-        <p className="text-navy/50 text-sm mb-6">Jeet Academy content dashboard</p>
+        <p className="text-navy/50 text-sm mb-6">JEET Engg. & Medical Academy \u2014 admin dashboard</p>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>

@@ -42,7 +42,7 @@ export default function HeroSlider({ banners }) {
             <div className="relative max-w-7xl mx-auto px-6 w-full">
               <div className="max-w-xl">
                 <p className="font-mono-num text-amber text-sm tracking-widest uppercase mb-4">
-                  Jeet Academy
+                  JEET Engg. &amp; Medical Academy
                 </p>
                 <h1 className="font-display text-white text-3xl md:text-5xl font-800 leading-tight mb-4">
                   {banner.heading}

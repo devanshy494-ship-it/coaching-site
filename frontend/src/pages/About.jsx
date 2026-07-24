@@ -6,7 +6,7 @@ export default function About() {
         Built on Results, Not Promises
       </h1>
       <p className="text-navy/70 leading-relaxed mb-6">
-        Jeet Academy has spent over 18 years preparing students for JEE, NEET, MHT-CET and the
+        JEET Engg. & Medical Academy has spent over 18 years preparing students for JEE, NEET, MHT-CET and the
         11th/12th board exams. What started as a single classroom has grown into a full-time
         institution, but the focus hasn't changed: rigorous teaching, small batch sizes, and
         faculty who are actually invested in each student's progress.

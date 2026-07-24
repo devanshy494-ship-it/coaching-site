@@ -28,8 +28,8 @@ export default function Navbar() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-5 flex items-center justify-between h-16">
-        <Link to="/" className="font-display font-800 text-xl text-navy tracking-tight">
-          Jeet<span className="text-amber">Academy</span>
+        <Link to="/" className="flex items-center h-16 py-2.5">
+          <img src="/logo.jpg" alt="JEET Engg. & Medical Academy" className="h-full w-auto object-contain" />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-7">

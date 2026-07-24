@@ -1,16 +1,35 @@
 import { Link } from 'react-router-dom';
 
+function InstagramIcon(props) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" {...props}>
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
 export default function Footer() {
   return (
     <footer className="bg-navy-dark text-white/70">
       <div className="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
         <div>
-          <h3 className="font-display text-white font-700 text-lg mb-3">
-            Jeet<span className="text-amber">Academy</span>
-          </h3>
+          <div className="bg-white rounded-lg inline-block p-2 mb-3">
+            <img src="/logo.jpg" alt="JEET Engg. & Medical Academy" className="h-12 w-auto object-contain" />
+          </div>
           <p className="text-sm">
             Coaching for JEE, NEET, MHT-CET and 11th/12th boards \u2014 built on results, not promises.
           </p>
+          <a
+            href="https://instagram.com/jeet_academy_wardha"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 mt-4 text-white/70 hover:text-amber text-sm"
+          >
+            <InstagramIcon className="w-4 h-4" />
+            @jeet_academy_wardha
+          </a>
         </div>
         <div>
           <h4 className="text-white font-medium mb-3 text-sm">Quick Links</h4>
@@ -24,9 +43,10 @@ export default function Footer() {
         <div>
           <h4 className="text-white font-medium mb-3 text-sm">Contact</h4>
           <ul className="space-y-2 text-sm">
-            <li>+91 98XXX XXXXX</li>
+            <li><a href="tel:+919168381781" className="hover:text-amber">+91 91683 81781</a></li>
+            <li><a href="tel:+919766137265" className="hover:text-amber">+91 97661 37265</a></li>
             <li>admissions@jeetacademy.in</li>
-            <li>Amravati, Maharashtra</li>
+            <li>Arvi Naka, Nalwadi Road, Wardha</li>
           </ul>
         </div>
         <div>
@@ -35,7 +55,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-white/10 py-5 text-center text-xs flex flex-col items-center gap-2">
-        <span>\u00a9 {new Date().getFullYear()} Jeet Academy. All rights reserved.</span>
+        <span>\u00a9 {new Date().getFullYear()} JEET Engg. & Medical Academy. All rights reserved.</span>
         <a
           href="/admin"
           target="_blank"
